@@ -1,4 +1,3 @@
-
 package bg.sofia.uni.fmi.mjt.boardgames.model;
 
 import java.util.Set;
